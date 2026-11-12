@@ -1,0 +1,328 @@
+body {
+    margin: 0;
+    padding: 0;
+    background: #fff;
+    color: #333;
+    font-family: Arial, sans-serif;
+    font-size: 1vw; /* 16px при ширине экрана 1600px */
+}
+
+/* Menu */
+#top-menu {
+    margin-bottom: 0.5625vw; 
+    padding: 0.3125vw 0; 
+    border: 1px solid #ddd;
+    border-radius: 0.3125vw; 
+    text-align: center;
+}
+
+#top-menu a {
+    display: inline-block;
+    margin: 0 0.25vw; 
+    padding: 0.625vw 1vw; 
+    border-radius: 0.3125vw;
+    color: #1683d8;
+    font-size: 0.875vw; 
+    text-decoration: none;
+}
+
+#top-menu a:hover,
+#top-menu a.active {
+    background: #168fe5;
+    color: #fff;
+}
+
+/* Верхние изображения */
+.gallery {
+    width: 98%;
+    margin: 0 auto 0.625vw; 
+    background: #fff;
+}
+
+.gallery div {
+    float: left;
+    width: calc(33.333% - 0.25vw); 
+    height: 7.8vw;
+    border-right: 0.25vw solid #fff; 
+    border-bottom: 0.25vw solid #fff;
+    overflow: hidden;
+    font-size: 1vw;
+}
+
+.gallery .block-tr {
+    float: right;
+    height: 15.6vw;
+    border-right: 0;
+}
+
+.gallery::after {
+    content: "";
+    display: block;
+    clear: both;
+}
+
+.gallery img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+/* Класс для равной высоты колонок */
+.columns-equal-height {
+    height: 59.4vw; 
+}
+
+/* Колонки */
+.content-area {
+    display: block;
+    width: 88%;
+    margin: 0 auto 1.25vw; 
+    letter-spacing: -0.31em;
+}
+
+.sidebar-left,
+.section-middle,
+.section-right {
+    display: inline-block;
+    vertical-align: top;
+    letter-spacing: normal;
+    min-width: 0;
+    height: 100%;
+}
+
+.sidebar-left {
+    width: calc(22% - 0.625vw); 
+    margin-right: 0.875vw; 
+}
+
+.section-middle {
+    width: calc(22% - 0.625vw);
+    margin-right: 0.875vw;
+}
+
+.section-right {
+    width: calc(56% - 0.5vw); 
+}
+
+/* Общие карточки */
+.card-side-tall,
+.card-pink-1,
+.card-pink-2,
+.card-blue-base {
+    padding: 1.0625vw; 
+    border-radius: 1.875vw; 
+    display: block;
+}
+
+/* Левая колонка*/
+.card-side-tall {
+    background: #b4c3c7;
+    height: calc(100% - 2.125vw); 
+}
+
+.card-side-img-top {
+    height: auto;
+    min-height: 15.625vw; 
+    margin-bottom: 1.125vw; 
+    overflow: hidden;
+    border-radius: 1.75vw; 
+    background: #fff;
+}
+
+.card-side-img-top img,
+.card-img-only img,
+.card-img-left img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+}
+
+.card-side-tall h3 {
+    text-align: center;
+}
+
+/* Средняя колонка */
+.card-pink-1 {
+    background: #f6b7d0;
+}
+
+.section-middle .card-pink-1 {
+    height: calc(50% - 2.3125vw); 
+    margin-bottom: 0.375vw; 
+}
+
+.section-middle .card-blue-base {
+    height: calc(50% - 1.875vw); 
+    padding: 0.4375vw 0.75vw 1.25vw; 
+    background: #b5dcf9;
+    border-radius: 1.25vw; 
+}
+
+.section-middle .card-pink-1 .card-img-only {
+    width: 90%;
+    margin: 0.75vw auto 0; 
+    border-radius: 1.75vw;
+    overflow: hidden;
+    height: auto;
+    min-height: 11.25vw; 
+}
+
+.section-middle .card-blue-base .card-img-left {
+    width: 90%;
+    margin: 0 auto 0.75vw; 
+    border-radius: 1.25vw;
+    height: auto;
+    min-height: 5.625vw; 
+}
+
+.section-middle .card-blue-base .card-text-right {
+    width: 100%;
+    min-width: 0;
+    margin: 0;
+    text-align: left;
+}
+
+.card-pink-1 h3,
+.card-blue-base h3 {
+    text-align: center;
+}
+
+/* Правая колонка */
+.section-right .card-pink-1,
+.section-right .card-pink-2,
+.section-right .card-blue-base {
+    display: block;
+    height: calc(25% - 2.40625vw); 
+    margin-bottom: 0.375vw; 
+}
+
+.section-right .card-pink-1:last-child,
+.section-right .card-pink-2:last-child,
+.section-right .card-blue-base:last-child {
+    margin-bottom: 0;
+}
+
+.section-right .card-pink-1,
+.section-right .card-pink-2 {
+    background: #f6b7d0;
+}
+
+.section-right .card-blue-base {
+    background: #b5dcf9;
+}
+
+.section-right .card-text-only,
+.section-right .card-text-right {
+    display: inline-block;
+    vertical-align: top;
+    width: calc(100% - 12.1875vw); 
+    margin: 0;
+    letter-spacing: -0.31em;
+}
+
+.section-right .card-text-only h3,
+.section-right .card-text-right h3 {
+    display: inline-block;
+    vertical-align: top;
+    width: 32%;
+    margin: 0;
+    letter-spacing: normal;
+}
+
+.section-right .card-copy {
+    display: inline-block;
+    vertical-align: top;
+    width: calc(68% - 0.75vw); 
+    margin-left: 0.75vw;
+    min-width: 0;
+    letter-spacing: normal;
+}
+
+.section-right .card-copy p {
+    margin: 0;
+    letter-spacing: normal;
+}
+
+.section-right .card-text-only p,
+.section-right .card-text-right p {
+    display: inline-block;
+    vertical-align: top;
+    width: calc(68% - 0.75vw);
+    margin-left: 0.75vw;
+    min-width: 0;
+    letter-spacing: normal;
+}
+
+.section-right .card-pink-1 .card-text-only,
+.section-right .card-pink-2 .card-text-only,
+.section-right .card-blue-base .card-text-right {
+    width: calc(100% - 12.1875vw);
+}
+
+.section-right .card-img-only,
+.section-right .card-img-left {
+    display: inline-block;
+    vertical-align: top;
+    width: 11.25vw; 
+    height: auto;
+    min-height: 6.625vw; 
+}
+
+.section-right .card-blue-base .btn {
+    margin: 0.625vw 0 0;
+}
+
+/* Общие настройки изображений карточек */
+.card-img-only,
+.card-img-left {
+    overflow: hidden;
+    border-radius: 1.75vw; 
+    background: #fff;
+}
+
+.card-img-left {
+    width: 10vw; 
+    height: auto;
+    max-height: 12vw; 
+}
+
+/* Buttons */
+.btn1 {
+    display: block;
+    width: fit-content;
+    margin: 0.625vw 0 0;
+    padding: 0.375vw 0.75vw; 
+    color: black;
+    font-size: 0.8125vw; 
+    text-decoration: none;
+}
+
+.card-pink-1 .btn1 {
+    margin: 0.625vw 0 0 auto;
+}
+
+.btn {
+    display: block;
+    width: fit-content;
+    margin: 0.625vw 0.625vw 0 auto;
+    padding: 0.375vw 0.75vw;
+    border-radius: 0.25vw; /* 4px */
+    background: #168fe5;
+    color: #fff;
+    font-size: 0.8125vw;
+    text-decoration: none;
+}
+
+.btn:hover {
+    background: #0876c5;
+}
+
+/* Footer */
+.footer {
+    padding: 1.25vw; 
+    color: #999;
+    font-size: 0.75vw; 
+    text-align: center;
+}
