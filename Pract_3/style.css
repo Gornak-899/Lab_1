@@ -1,0 +1,254 @@
+body {
+    background-color: #f8f9fa;
+}
+/* Навигация */
+nav:has(.nav-btn) {
+    display: flex;
+    border-top: 0.15vw solid #e0e4ec;     
+    border-bottom: 0.15vw solid #e0e4ec; 
+    padding: 0 1.25vw;                   
+    margin: 0.25vw 0;                     
+    align-items: center;
+}
+.nav-btn {
+    text-decoration: none;
+    padding: 0.5vw 0.95vw;                
+    color: black;
+    font-size: 0.85vw;                     
+}
+.nav-btn.active {
+    color: #008000;
+    font-size: 1.2vw;                     
+    border-left: 0.2vw double #e0e4ec;    
+    border-right: 0.2vw double #e0e4ec;    
+}
+/* Галерея */
+.gallery {
+    display: grid;
+    width: 90vw;                         
+    height: 15.6vw;
+    margin: 0.7vw auto;                    
+    grid-template-columns: repeat(3, 1fr);
+    grid-template-rows: repeat(4, 1fr);
+}
+.gallery-item {
+    overflow: hidden;
+}
+.gallery-item img {
+    width: 100%;                          
+}
+.gallery > .img1{
+    grid-area: 1 / 1 / 3 / 2;
+}
+.gallery > .img2{
+    grid-area: 2 / 2 / 4 / 3;
+}
+.gallery > .img3{
+    grid-area: 1 / 3 / 3 / 4;
+}
+.gallery > .img4{
+    grid-area: 3 / 1 / 5 / 2;
+}
+.gallery > .img5{
+    grid-area: 4 / 2 / 5 / 3;
+}
+.gallery > .img6{
+    grid-area: 3 / 3 / 5 / 4;
+}
+/* Рисунки */
+.paint {
+    display: flex;
+    justify-content: space-around;
+    text-align: center;
+    width: 100%;                       
+    margin: 0.7vw auto;                   
+}
+.paint > .paint-item {
+    display: flex;
+    flex-direction: column;
+    overflow: hidden;
+    width: 8vw;                          
+    height: auto;                      
+}
+.paint-item img {
+    margin: 0 auto 0.3vw;
+    width: 90%;                         
+    height: 4.4vw;                       
+    border-radius: 100%;
+}
+.paint-item h3 {
+    margin: 0;
+}
+/* Карточки */
+.main-content1 {
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+}
+.main-content1 > .card {
+    display: flex;
+    width: 50vw;                        
+    margin: 0.25vw auto;                
+    background: #f6b7d0;
+    border-radius: 0.625vw;                
+}
+.main-content2 {
+    display: flex;
+    justify-content: space-around;
+}
+.main-content2 > .card {
+    display: flex;
+    flex-direction: column;
+    width: 40vw;                         
+    background: #BCAAA4;
+    margin: 0.25vw 0;                     
+    border-radius: 0.625vw;               
+}
+.main-content1 > .card > .card-title {
+    flex: 1;
+}
+.main-content1 > .card > .card-img {
+    flex: 1;
+}
+.main-content1 > .card > .card-content {
+    flex: 2;
+}
+.card-img {
+    overflow: hidden;
+    height: auto;
+    object-fit: cover;
+    max-height: 10vw;
+    margin: 0.5vw;                      
+    border-radius: 0.625vw;               
+}
+.card-title {
+    margin: 0.5vw 0.25vw;                
+    text-align: center;               
+}
+.card-content {
+    padding: 0 1vw;                        
+}
+.main-content2 > .card > .card-img {
+    width: 95%;
+    max-height: 15vw;
+    margin: 0.5vw auto;
+}
+/*Выравнивание кнопок*/
+.main-content1 > .card:has(+ .card) .card-content > p:last-child {
+    text-align: right;
+}
+.main-content2 > .card:not(:has(~ .card)) > div:last-of-type {
+    text-align: right;
+}
+/* Кнопка */
+.btn {
+    width: fit-content;
+    height: fit-content;
+    margin: 0.625vw 0.625vw;
+    padding: 0.375vw 0.75vw;
+    border-radius: 0.25vw;
+    background: #168fe5;
+    color: #fff;
+    font-size: 0.8125vw;
+    text-decoration: none;
+}
+/* Конец */
+.footer {
+    padding: 1.25vw;
+    color: #999;
+    font-size: 0.75vw;
+    text-align: center;
+}
+/*Адаптив*/
+@media (max-width: 750px) {
+    /*Меню*/
+    nav {
+        flex-wrap: wrap;
+        justify-content: center;
+        padding: 0.5vw 0;
+    }
+    .nav-btn {
+        width: 50%;
+        box-sizing: border-box;
+        text-align: center;
+        font-size: 3vw;
+    }
+    .nav-btn.active {
+        font-size: 3.6vw;
+    }
+    /*Галерея*/
+    .gallery {
+        grid-template-columns: 1fr;
+        grid-template-rows: none;
+        height: auto;
+    }
+    .gallery > .img1,
+    .gallery > .img2,
+    .gallery > .img3,
+    .gallery > .img4,
+    .gallery > .img5,
+    .gallery > .img6 {
+        grid-column-start: auto;
+        grid-column-end: auto;
+        grid-row-start: auto;
+        grid-row-end: auto;
+    }
+    .gallery-item img {
+        height: 100%;
+        object-fit: cover;
+    }
+    /*Кружки*/
+    .paint {
+        flex-direction: column;
+        align-items: center;
+    }
+    .paint > .paint-item {        
+        width: 60%;
+        margin: 1vw 0;
+    }
+    .paint-item img {
+        width: 20vw;               
+        height: 20vw;             
+        object-fit: cover;          
+    }
+    /*Карточки*/
+    .main-content1 > .card {
+        flex-direction: column;
+    }
+    .main-content1 > .card {
+        width: 90vw;
+        max-height: 170vw;   
+        overflow: hidden;
+    }
+    .card-content {
+        width: auto;             
+        padding: 0 2vw;
+    }   
+    .card-img {
+        width: 90%;
+        max-height: 40vw;
+        margin: 1vw auto; 
+        height: auto;
+    }
+    .main-content2 > .card > .card-img {
+        width: 90%;
+        max-height: 40vw;
+        margin: 1vw auto;       
+    }
+    .main-content2 {
+        flex-direction: column;
+        align-items: center;
+    }
+    .main-content2 > .card {
+        width: 90vw;
+        max-height: 170vw;     
+        overflow: hidden;
+    }
+    /*Кнопка*/
+    .btn {
+        font-size: 2.5vw;
+    }
+    .footer {
+        font-size: 11px;
+    }
+}
